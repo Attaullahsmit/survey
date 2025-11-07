@@ -1,0 +1,71 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Survey Form</title>
+</head>
+<body>
+
+  <h2 align="center">Survey Form</h2>
+
+  <form align="center" style="width:80%; margin:auto; border:2px solid black; padding:20px;">
+    <p>Let us know how we can improve freeCodeCamp</p>
+
+    <!-- Name -->
+    <label for="name">* Name:</label>
+    <input type="text" id="name" placeholder="Enter your name"><br><br>
+
+    <!-- Email -->
+    <label for="email">* Email:</label>
+    <input type="email" id="email" placeholder="Enter your email"><br><br>
+
+    <!-- Age -->
+    <label for="age">* Age:</label>
+    <input type="number" id="age" placeholder="Age"><br><br>
+
+    <!-- Role -->
+    <label for="role">Which option best describes your current role?</label>
+    <select id="role">
+      <option>Student</option>
+      <option>Full Time Job</option>
+      <option>Full Time Learner</option>
+      <option>Prefer not to say</option>
+      <option>Other</option>
+    </select><br><br>
+
+    
+    <p>How likely is it that you would recommend freeCodeCamp to a friend?</p>
+    <input type="radio" id="definitely" name="recommend" value="definitely">
+    <label for="definitely">Definitely</label><br>
+    <input type="radio" id="maybe" name="recommend" value="maybe">
+    <label for="maybe">Maybe</label><br>
+    <input type="radio" id="notsure" name="recommend" value="notsure">
+    <label for="notsure">Not sure</label><br><br>
+
+    
+    <label for="like">What do you like most in FCC</label>
+    <select id="like">
+      <option>Select an option</option>
+      <option>Challenges</option>
+      <option>Projects</option>
+      <option>Community</option>
+      <option>Open Source</option>
+    </select><br><br>
+
+    
+    <p>Things that should be improved in the future<br>(Check all that apply)</p>
+    <input type="checkbox" id="front" value="front-end">
+    <label for="front">Front-end Projects</label><br>
+
+    <input type="checkbox" id="back" value="back-end">
+    <label for="back">Back-end Projects</label><br>
+
+    <input type="checkbox" id="data" value="data-visualization">
+    <label for="data">Data Visualization</label><br><br>
+
+    
+    <input type="submit" value="Submit">
+  </form>
+
+</body>
+</html>
